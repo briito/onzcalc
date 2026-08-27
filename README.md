@@ -1,1 +1,1 @@
-# juroscalc
+# onzcalc
